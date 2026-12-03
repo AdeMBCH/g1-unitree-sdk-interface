@@ -1,0 +1,9 @@
+# Explicit allowlist: nothing else is included by default.
+*
+!.gitignore
+!README.md
+!sdk_worker.py
+!tests/
+tests/*
+!tests/test_safety.py
+!tests/test_sdk_loopback.py
